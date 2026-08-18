@@ -1,0 +1,11 @@
+{
+  "name": "tds-ga7-release-gate",
+  "version": "1.0.0",
+  "description": "Deterministic release gate evaluator for GitHub Actions container promotions",
+  "main": "release-gate.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node index.js"
+  },
+  "license": "MIT"
+}
